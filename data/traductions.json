@@ -407,5 +407,7 @@
  "226154009f628d7ad285e630934ef2150073959f": "NumPlay sur les calculatrices TI et Casio",
  "c950c2c69fa460fdf9fb2e4d5ed553d600d705d6": "NumPlay, tout ça dans un seul fichier, accessible depuis un seul menu. NumPlay.tns contient 35 jeux, NumPlay.g3a 25, et NumPlay.b84 et NumPlay.b83 15 chacun.",
  "12b16fe2651a591d960173eb40fe2bfc5f27063a": "Cookie Clicker compte correctement et ne plante plus, tout comme les gros chiffres des autres jeux. Les clics ne sont pas manqués quand le jeu ralentit.",
- "cbce682a2d5ee7c2a1eec7db4cefe56584d5f9f1": "Appuyer simultanément sur ces trois touches ne permet plus d'ouvrir l'inventaire, de sauter ou de lâcher l'objet."
+ "cbce682a2d5ee7c2a1eec7db4cefe56584d5f9f1": "Appuyer simultanément sur ces trois touches ne permet plus d'ouvrir l'inventaire, de sauter ou de lâcher l'objet.",
+ "1c2896bdc82c7c663354d2e41f91858f63a6e4d8": "Epsilon 26.4.1",
+ "ba288a8bfea394edb0be456eace14bd42e56fc67": "L'écran d'accueil ne présente plus de traces et NumPlay ne redémarre plus la calculatrice. Quand la calculatrice ne conserve qu'une partie de NumPlay, la fiche « Paramètres » l'indique."
 }
