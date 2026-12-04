@@ -1,9 +1,9 @@
 {
- "genere": "2026-12-03T04:03:12.705Z",
- "empreinte": "cc9e28c4cc9e217c4158875c4c42b81cd0e0784e781f55830f511c49783f6cc3",
+ "genere": "2026-12-04T05:25:02.825Z",
+ "empreinte": "45c3efa4f5426fe734b508a656a86403ccc2cbdf01f2ec4dfbe83da0731cbade",
  "numplay": {
-  "version": "1.24.32",
-  "release": "v1.24.32"
+  "version": "1.24.33",
+  "release": "v1.24.33"
  },
  "jeux": 83
 }
