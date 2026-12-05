@@ -412,5 +412,7 @@
  "ba288a8bfea394edb0be456eace14bd42e56fc67": "L'écran d'accueil ne présente plus de traces et NumPlay ne redémarre plus la calculatrice. Quand la calculatrice ne conserve qu'une partie de NumPlay, la fiche « Paramètres » l'indique.",
  "f897b720232372c6a70a109f89a1454c0551f809": "Angry Birds, c'est pas cher",
  "fbd96bdf6d68789fe3102d153465919d30312a5b": "Sa sauvegarde ne prend qu'environ 1 Ko au lieu de 7 Ko sur les 42 Ko de la calculatrice, donc le message « Mémoire pleine » apparaît rarement. Quand ça arrive, le jeu t'explique comment faire de la place.",
- "6b5db58a58899ca443fe2cc0835ec15461d048da": "Les jeux eux-mêmes (Doom.nwa, CookieClicker.nwa et les autres) se lancent de la même manière que NumPlay depuis la version 1.24.32. C'est aussi le cas de Retro-Go, de NumPlay Studio."
+ "6b5db58a58899ca443fe2cc0835ec15461d048da": "Les jeux eux-mêmes (Doom.nwa, CookieClicker.nwa et les autres) se lancent de la même manière que NumPlay depuis la version 1.24.32. C'est aussi le cas de Retro-Go, de NumPlay Studio.",
+ "9c78260993269152473562ecf6f907e62c82a911": "L'argent dans « Plants vs. Zombies »",
+ "702872b993e64fe80e7e62252e134d9f75b6f87f": "Les pièces que tu ramasses s'ajoutent à ton argent."
 }
