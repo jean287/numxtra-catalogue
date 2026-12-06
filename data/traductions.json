@@ -414,5 +414,11 @@
  "fbd96bdf6d68789fe3102d153465919d30312a5b": "Sa sauvegarde ne prend qu'environ 1 Ko au lieu de 7 Ko sur les 42 Ko de la calculatrice, donc le message « Mémoire pleine » apparaît rarement. Quand ça arrive, le jeu t'explique comment faire de la place.",
  "6b5db58a58899ca443fe2cc0835ec15461d048da": "Les jeux eux-mêmes (Doom.nwa, CookieClicker.nwa et les autres) se lancent de la même manière que NumPlay depuis la version 1.24.32. C'est aussi le cas de Retro-Go, de NumPlay Studio.",
  "9c78260993269152473562ecf6f907e62c82a911": "L'argent dans « Plants vs. Zombies »",
- "702872b993e64fe80e7e62252e134d9f75b6f87f": "Les pièces que tu ramasses s'ajoutent à ton argent."
+ "702872b993e64fe80e7e62252e134d9f75b6f87f": "Les pièces que tu ramasses s'ajoutent à ton argent.",
+ "92d0ebdf695ece1c58e26b978509354aaad47a55": "Évite les points, ramasse les pièces",
+ "89b5cf5d7bd35336d19124d19decf10853852b77": "Évite les points et récupère les pièces sur la calculatrice NumWorks. Les 30 niveaux du jeu original.",
+ "f529c6b7d09945c5c98103e76fe5ceb9c587091d": "D'après « The World's Hardest Game » de Snubby Land",
+ "39f5b9380b3c473467330e1dbc33114460e31a23": "Le jeu le plus difficile du monde",
+ "c1c6390b4b6d7162437a65868d67efd789ca1530": "Évite les points et récupère les pièces. Les 30 niveaux de la version originale de WorldsHardestGame.nwa, proposée par Bobydeluxe.",
+ "c029d4a826b74aef63202125c3549b9178026003": "un peu plus petit."
 }
