@@ -1,9 +1,9 @@
 {
- "genere": "2026-12-11T21:08:32.790Z",
- "empreinte": "5cd4e401c5a448b061b8a1799e9dfe2e1e05a4f1dfbcd9ac97f4f8dcc6e0435e",
+ "genere": "2026-12-12T19:54:19.380Z",
+ "empreinte": "fc01b075c75beaac5079ab4294bc92c8bc67b2101a15fa432d607ad3b65d3f33",
  "numplay": {
-  "version": "1.24.40",
-  "release": "v1.24.40"
+  "version": "1.24.45",
+  "release": "v1.24.45"
  },
  "jeux": 86
 }
