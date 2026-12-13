@@ -463,5 +463,8 @@
  "b9ba0c9d77208db2d203b74724a854cba1fe244a": "Tu peux terminer le dernier niveau de Doors après avoir attendu un peu.",
  "e42d179e1cf9f82ddfb5721a1cc68234b5941d9e": "Tes sélections restent telles quelles, tu peux réorganiser tes propres applications, et l'icône de Core Ball conserve ses couleurs.",
  "346e4155d74830f62a454c344cdeb12a8f209573": "des exemplaires plus petits.",
- "16952efb3c32b833f6576aa69925a57d1d92e5b1": "C'est plus rapide de quitter une partie."
+ "16952efb3c32b833f6576aa69925a57d1d92e5b1": "C'est plus rapide de quitter une partie.",
+ "0900eb1d73875decad7fd2276bb855c5a0d581f5": "Un fichier de sauvegarde par jeu, et plus de jeux en français et en chinois",
+ "440c5eb4a36144deb8801301d6236980303f0700": "Les jeux de NumPlay enregistrent leurs sauvegardes dans numplay_saves.py, chaque gros jeu ayant son propre script. Les anciens fichiers de sauvegarde y sont déplacés la première fois que tu joues.",
+ "84ed4d75d84b6ddf1d13da451f44805b953ee32d": "33 jeux supplémentaires en français et en chinois, et « Celeste » en français."
 }

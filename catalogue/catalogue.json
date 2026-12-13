@@ -1,11 +1,11 @@
 {
- "genere": "2026-12-12T19:54:19.380Z",
- "empreinte": "fc01b075c75beaac5079ab4294bc92c8bc67b2101a15fa432d607ad3b65d3f33",
+ "genere": "2026-12-13T19:19:22.597Z",
+ "empreinte": "df2c1d6cc8215cc56911d8271163be555648980941efd694540f07ba68dceb76",
  "format": 1,
  "source": "https://github.com/Mason363/NumPlay",
  "numplay": {
-  "version": "1.24.45",
-  "release": "v1.24.45"
+  "version": "1.24.46",
+  "release": "v1.24.46"
  },
  "jeux": [
   {
@@ -65,10 +65,10 @@
    ],
    "fichier": {
     "nom": "NumBlocks.nwa",
-    "taille": 955124,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/NumBlocks.nwa",
-    "sha256": "3364d999b5b03735164ee651df1e80c9c8f88660675e3ca2a2c5629762276c9d",
-    "maj": "2026-12-12T17:04:26Z"
+    "taille": 955900,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/NumBlocks.nwa",
+    "sha256": "2d850374bbae2d2ba9df9b099dc876afc4f8952d894817bc4e47fd231274d269",
+    "maj": "2026-12-13T00:27:12Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/numblocks",
    "fr": {
@@ -101,10 +101,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "HollowKnight.nwa",
-    "taille": 2308172,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/HollowKnight.nwa",
-    "sha256": "79b3c0001055cf631c35c37ff8dd69ff5da5d3b2a3b634638202a28f1226a7e1",
-    "maj": "2026-12-12T17:04:17Z"
+    "taille": 2313080,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/HollowKnight.nwa",
+    "sha256": "69f12ce3bb47a855442ff4b3c0b29fa4e0363d7d32d6bede8c38092ff3224f29",
+    "maj": "2026-12-13T00:27:04Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/hollowknight",
    "fr": {
@@ -133,10 +133,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "NumDrive.nwa",
-    "taille": 251728,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/NumDrive.nwa",
-    "sha256": "cc1f4c3c82163b00c3aecc8139e97365baa71a6abfd830e800ccb24f56e8c3f5",
-    "maj": "2026-12-12T17:04:26Z"
+    "taille": 255064,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/NumDrive.nwa",
+    "sha256": "b15d6b05079573917628ad18ff8cccb4630cc4fb0a0d09e88f789358d1b5e5e7",
+    "maj": "2026-12-13T00:27:12Z"
    },
    "depot": "https://github.com/Mason363/NumDrive",
    "fr": {
@@ -166,10 +166,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "Celeste.nwa",
-    "taille": 2877280,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/Celeste.nwa",
-    "sha256": "911080088474a6c76cfa566223fd2f0098b37ffa2512e876e7c2483b11df79f4",
-    "maj": "2026-12-12T17:04:17Z"
+    "taille": 2881964,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/Celeste.nwa",
+    "sha256": "91e1c415317487b597ae2f0ac8292457c21a99df21401cf0bb48d4ac2b647497",
+    "maj": "2026-12-13T00:27:04Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/celeste",
    "fr": {
@@ -198,10 +198,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "Balatro.nwa",
-    "taille": 302468,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/Balatro.nwa",
-    "sha256": "be2cb9c7fba74d25604bae4978551a27c7cb49d1e340d64002c76d74fb596742",
-    "maj": "2026-12-12T17:04:26Z"
+    "taille": 305180,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/Balatro.nwa",
+    "sha256": "13763ef2a3dcaf3f95be34fd2e6f3a1059db5a12c873568f73fe20c63d872f6d",
+    "maj": "2026-12-13T00:27:12Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/balatro",
    "fr": {
@@ -237,10 +237,10 @@
    ],
    "fichier": {
     "nom": "Undertale.nwa",
-    "taille": 2090400,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/Undertale.nwa",
-    "sha256": "05b252ec4fd163c172d189be972502e4823768012ce0c71f4ed4f264d3f76f73",
-    "maj": "2026-12-12T17:04:17Z"
+    "taille": 2094628,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/Undertale.nwa",
+    "sha256": "d647979857fdffd12240b33e683c57ecf20d0d17c78b23691a45b5486b389686",
+    "maj": "2026-12-13T00:27:04Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/undertale",
    "fr": {
@@ -275,10 +275,10 @@
    ],
    "fichier": {
     "nom": "NumDash.nwa",
-    "taille": 879596,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/NumDash.nwa",
-    "sha256": "31099877c687fccbf8e07222e06d445f8b6c8c3df8f8950ad6b27d1030b55e7b",
-    "maj": "2026-12-12T17:04:25Z"
+    "taille": 885916,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/NumDash.nwa",
+    "sha256": "7cd51b5c2221e8edebad3f6827022e8727b3a73f012cd2e433b614d7be7e586d",
+    "maj": "2026-12-13T00:27:12Z"
    },
    "depot": "https://github.com/Mason363/NumDash",
    "fr": {
@@ -308,10 +308,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "FridayNightFunkin.nwa",
-    "taille": 1921372,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/FridayNightFunkin.nwa",
-    "sha256": "a7ec49e0a749909b63eb693958886ca60bf6dd40b1598a5cd027c38cb99027ea",
-    "maj": "2026-12-12T17:04:21Z"
+    "taille": 1927400,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/FridayNightFunkin.nwa",
+    "sha256": "1cb06e3fc5a5008900b1fb6a5ceed6673a47d43eb7fa53d6a0db900ddb2bbbef",
+    "maj": "2026-12-13T00:27:07Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/fnf",
    "fr": {
@@ -340,10 +340,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "BuckshotRoulette.nwa",
-    "taille": 268296,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/BuckshotRoulette.nwa",
-    "sha256": "017ca825b10ae1e2455f2d76b0cafc50effb4afa31ad808bcf3ba16624276307",
-    "maj": "2026-12-12T17:04:26Z"
+    "taille": 270948,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/BuckshotRoulette.nwa",
+    "sha256": "ea1023639b4c762e675ce5d52c51be7f7d87f0005a3ae54b746d567360f42ead",
+    "maj": "2026-12-13T00:27:13Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/buckshot",
    "fr": {
@@ -373,10 +373,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "AngryBirds.nwa",
-    "taille": 1836412,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/AngryBirds.nwa",
-    "sha256": "34736eb344c2e938fa59c7ff15e77a14a518f226512c3aa129e3f49f464f7a67",
-    "maj": "2026-12-12T17:04:21Z"
+    "taille": 1842036,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/AngryBirds.nwa",
+    "sha256": "8550d1ef42ce540c4215058661689a6d0234cd1399833f0fa6d846f14bfb0964",
+    "maj": "2026-12-13T00:27:08Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/angrybirds",
    "fr": {
@@ -405,10 +405,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "CrossyRoad.nwa",
-    "taille": 25124,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/CrossyRoad.nwa",
-    "sha256": "a7a52efa43be5b4da48be1832b76ef85b38688b438ed9505c00b53c30d11d760",
-    "maj": "2026-12-12T17:04:25Z"
+    "taille": 28300,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/CrossyRoad.nwa",
+    "sha256": "f64816dcc926237ab7e129ddf781d2636c2ff0f3ebff8185cdcc885d406db040",
+    "maj": "2026-12-13T00:27:12Z"
    },
    "depot": "https://github.com/Mason363/CrossyWorks",
    "fr": {
@@ -438,10 +438,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "SubwaySurfers.nwa",
-    "taille": 1871376,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/SubwaySurfers.nwa",
-    "sha256": "e20f336d65ec74b0690dd678041bda11e9a9c0b744ddc169cea5af26660119eb",
-    "maj": "2026-12-12T17:04:18Z"
+    "taille": 1876864,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/SubwaySurfers.nwa",
+    "sha256": "10aa6a51bb54694f191154f05cd87a2d0e3e6564528f21064dda963b35d0b8e4",
+    "maj": "2026-12-13T00:27:05Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/subway",
    "fr": {
@@ -470,10 +470,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "PortalReturns.nwa",
-    "taille": 47028,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/PortalReturns.nwa",
-    "sha256": "5343c0a81afc09584bd0a069b5f43c0f1c50d15f984482a5725eba1efb2dd7ec",
-    "maj": "2026-12-12T17:04:26Z"
+    "taille": 49668,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/PortalReturns.nwa",
+    "sha256": "d910458cd188449d9ff0c8e83a98d14901886253c0619b5b728fd409776429a8",
+    "maj": "2026-12-13T00:27:13Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/portal",
    "fr": {
@@ -503,10 +503,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "JetpackJoyride.nwa",
-    "taille": 693096,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/JetpackJoyride.nwa",
-    "sha256": "d2c8759fb0c31c9bf7d25df3415940e359f84dd3070a10e6ea1d8dae7550174d",
-    "maj": "2026-12-12T17:04:20Z"
+    "taille": 697500,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/JetpackJoyride.nwa",
+    "sha256": "5f191e12fd6055329e48c45008288ea566835650c1df3b0f27c0b5623a966873",
+    "maj": "2026-12-13T00:27:06Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/jetpackjoyride",
    "fr": {
@@ -535,10 +535,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "BlockBlast.nwa",
-    "taille": 35932,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/BlockBlast.nwa",
-    "sha256": "a06088aa884f4ae99f89e455c6d57eb1188a8cd654fe0a648502e780c56d3290",
-    "maj": "2026-12-12T17:04:26Z"
+    "taille": 38824,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/BlockBlast.nwa",
+    "sha256": "001a14b233f72963436f0261b356019810b44e445486c7744833fbf1027ba713",
+    "maj": "2026-12-13T00:27:12Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/blockblast",
    "fr": {
@@ -568,10 +568,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "MonkeyMart.nwa",
-    "taille": 636808,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/MonkeyMart.nwa",
-    "sha256": "5044fc1190d642c03596626c2d91c0a298bb5dbc3deadda246522176e864e2ca",
-    "maj": "2026-12-12T17:04:20Z"
+    "taille": 640736,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/MonkeyMart.nwa",
+    "sha256": "fd97a6798569f34af83a8055bcf8f010df7c55ea0987c08530d567e4a562d1c3",
+    "maj": "2026-12-13T00:27:07Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/monkeymart",
    "fr": {
@@ -600,10 +600,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "SuikaGame.nwa",
-    "taille": 40120,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/SuikaGame.nwa",
-    "sha256": "109b577d10f632d211f7b7509d1f65a14785d2eff3d28c850d59604b1d8fb806",
-    "maj": "2026-12-12T17:04:26Z"
+    "taille": 43152,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/SuikaGame.nwa",
+    "sha256": "192475540ddc46e3598855bb01505f325f641e79fcf3395b8db829c19509a46c",
+    "maj": "2026-12-13T00:27:13Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/suika",
    "fr": {
@@ -634,10 +634,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "PlantsVsZombies.nwa",
-    "taille": 1795872,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/PlantsVsZombies.nwa",
-    "sha256": "68c8ad8803dd1ef1da2d917a570e116bcce38312200fe7f66ccc3954a6aa78ff",
-    "maj": "2026-12-12T17:04:19Z"
+    "taille": 1800840,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/PlantsVsZombies.nwa",
+    "sha256": "a71bdc905f0f59482ec8863c19ab30d4d71cc185381a3d61d660ffa83b3a2a28",
+    "maj": "2026-12-13T00:27:06Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/pvz",
    "fr": {
@@ -667,10 +667,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "Tetris.nwa",
-    "taille": 183032,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/Tetris.nwa",
-    "sha256": "826de7af3b81a29fe8304111311549dbb7f956cedb656fdd867350fdd84c85d6",
-    "maj": "2026-12-12T17:04:26Z"
+    "taille": 196580,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/Tetris.nwa",
+    "sha256": "9624f5e035bbc5f951445771e131016ce032ac61a6435905d856ce6de059e7ff",
+    "maj": "2026-12-13T00:27:13Z"
    },
    "depot": "https://github.com/Tatone26/Numworks-games/tree/main/apps/tetris",
    "fr": {
@@ -700,10 +700,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "TombOfTheMask.nwa",
-    "taille": 264136,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/TombOfTheMask.nwa",
-    "sha256": "47ef827b76137a6efc381065e771503d53c8944ed7a92101a605a55329c5765d",
-    "maj": "2026-12-12T17:04:21Z"
+    "taille": 268500,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/TombOfTheMask.nwa",
+    "sha256": "57b106d44b12931b95be745cb80ece081963a6b64fd139e9b29f3ffae49c2ab7",
+    "maj": "2026-12-13T00:27:07Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/tombofthemask",
    "fr": {
@@ -733,10 +733,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "DoodleJump.nwa",
-    "taille": 141256,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/DoodleJump.nwa",
-    "sha256": "79efc54a15147c8d52f9301e72d08f6071ab25effabe6736da0ff73e07803586",
-    "maj": "2026-12-12T17:04:24Z"
+    "taille": 145244,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/DoodleJump.nwa",
+    "sha256": "752028a4bce669a8adc8b9d1ade32da37f5d74a3a37b7fac627cd4c7a8b8d98f",
+    "maj": "2026-12-13T00:27:11Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/doodlejump",
    "fr": {
@@ -766,10 +766,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "StickmanHook.nwa",
-    "taille": 228816,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/StickmanHook.nwa",
-    "sha256": "416d452b5beeaa67ef4032ce437623ab5298d03f19850255b692baebf009cccc",
-    "maj": "2026-12-12T17:04:20Z"
+    "taille": 234336,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/StickmanHook.nwa",
+    "sha256": "66c88a438bfb1850e5a097a27e747d98fb324b5af60eb90da9e859b868a1e732",
+    "maj": "2026-12-13T00:27:06Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/stickmanhook",
    "fr": {
@@ -798,10 +798,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "PacMan.nwa",
-    "taille": 29428,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/PacMan.nwa",
-    "sha256": "81702157bd16c15eee37efb45617b5d558fb965a4a8123274ba5c830512f67a1",
-    "maj": "2026-12-12T17:04:27Z"
+    "taille": 32292,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/PacMan.nwa",
+    "sha256": "9af057bd2ca2869525f4f57d70a60b411fa24da83ab7f24b12b1d2270aae9672",
+    "maj": "2026-12-13T00:27:14Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/pacman",
    "fr": {
@@ -831,10 +831,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "Dune.nwa",
-    "taille": 443400,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/Dune.nwa",
-    "sha256": "b85eb610d6f00fdae3254118eda824f475a340b9f5445b7151236e842085d55c",
-    "maj": "2026-12-12T17:04:20Z"
+    "taille": 448744,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/Dune.nwa",
+    "sha256": "b926565969ac2375eb019ba3d6b583fbe202097714f219cdeb45db140235a14a",
+    "maj": "2026-12-13T00:27:07Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/dune",
    "fr": {
@@ -863,10 +863,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "FlappyBird.nwa",
-    "taille": 31232,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/FlappyBird.nwa",
-    "sha256": "8482c78e4f4ce8d58d1b50e10ca5f00444df9d8d9d6b1baf45a86c41ede2d9d9",
-    "maj": "2026-12-12T17:04:27Z"
+    "taille": 34192,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/FlappyBird.nwa",
+    "sha256": "12352656b08336e48c1853fd1ab84c66deee3d03d5ac2477330a92745cc5c0a9",
+    "maj": "2026-12-13T00:27:13Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/flappybird",
    "fr": {
@@ -912,10 +912,10 @@
    ],
    "fichier": {
     "nom": "Doom.nwa",
-    "taille": 2190504,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/Doom.nwa",
-    "sha256": "d1dee5052325d3adf7001b792197fc492dc67b1b9c1c0e33db0094fe5dabbb8d",
-    "maj": "2026-12-12T17:04:19Z"
+    "taille": 2196432,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/Doom.nwa",
+    "sha256": "c862793c20d6582a9775d3488194f787e6771f2a5c7b8bd6bf90f9442f6e7e0c",
+    "maj": "2026-12-13T00:27:06Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/doom",
    "fr": {
@@ -944,10 +944,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "TwoPlayers.nwa",
-    "taille": 45036,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/TwoPlayers.nwa",
-    "sha256": "e5fbe77a56ecb895e5924ce61fb95b79a5401d5acb964e55ca23771bffbe3e8b",
-    "maj": "2026-12-12T17:04:28Z"
+    "taille": 47948,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/TwoPlayers.nwa",
+    "sha256": "f9dac22a6144f45b46fe46730dd8939802ca819be1f7c1b62993083233c961dc",
+    "maj": "2026-12-13T00:27:14Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/twoplayer",
    "fr": {
@@ -977,10 +977,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "UNO.nwa",
-    "taille": 98800,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/UNO.nwa",
-    "sha256": "a77c2318df92b9c97e2f424a42f7b4c00f66c9bf5baf5dde307b3f326dd70b77",
-    "maj": "2026-12-12T17:04:21Z"
+    "taille": 104452,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/UNO.nwa",
+    "sha256": "ac6cab615dc9c8bf353dbb3ed30fbc08e098a2de7603274907a81d604f2d1809",
+    "maj": "2026-12-13T00:27:07Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/uno",
    "fr": {
@@ -1009,10 +1009,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "NumChess.nwa",
-    "taille": 34852,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/NumChess.nwa",
-    "sha256": "6de90488c6b843ed87ce0095368ac13e40a9c709bf4fd8b807b560df249afabf",
-    "maj": "2026-12-12T17:04:27Z"
+    "taille": 37516,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/NumChess.nwa",
+    "sha256": "729b4a94f912c9ab86e373255cb3be3b01a7a4b7014905c635d5d20b4c3ab37d",
+    "maj": "2026-12-13T00:27:13Z"
    },
    "depot": "https://github.com/Mason363/NumChess",
    "fr": {
@@ -1042,10 +1042,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "Mahjong.nwa",
-    "taille": 58760,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/Mahjong.nwa",
-    "sha256": "2182956d11d6835338c28e71741820c74bfb3b6c8bccef030f7015ad5f9debea",
-    "maj": "2026-12-12T17:04:21Z"
+    "taille": 65048,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/Mahjong.nwa",
+    "sha256": "aa2ea5db3e6f24b62795ec29d75fede9ce86fd4f1dfa312645ae36e56a5af85a",
+    "maj": "2026-12-13T00:27:08Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/mahjong",
    "fr": {
@@ -1075,10 +1075,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "FlappyDunk.nwa",
-    "taille": 426224,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/FlappyDunk.nwa",
-    "sha256": "30216f6fdaeb58eed8e32f2df908bab064b8ee567edda8f47929b76dd71e02cb",
-    "maj": "2026-12-12T17:04:24Z"
+    "taille": 431224,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/FlappyDunk.nwa",
+    "sha256": "19d03f5e91e87ce47665c545518e8d6a09aeba00e0f17db660466216fe04e634",
+    "maj": "2026-12-13T00:27:11Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/flappydunk",
    "fr": {
@@ -1109,10 +1109,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "FiveNightsAtFreddys.nwa",
-    "taille": 1109604,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/FiveNightsAtFreddys.nwa",
-    "sha256": "851cc84a127932fa2ba404c8f4384db357859f21bbabd7a57c7cd0a706c70915",
-    "maj": "2026-12-12T17:04:18Z"
+    "taille": 1114152,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/FiveNightsAtFreddys.nwa",
+    "sha256": "bff022a5bff33e5286faf03b0d60aa02453c07dfd4b0ad875d51c4d9e3c0fc77",
+    "maj": "2026-12-13T00:27:05Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/fnaf",
    "fr": {
@@ -1141,10 +1141,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "ChromeDino.nwa",
-    "taille": 32448,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/ChromeDino.nwa",
-    "sha256": "26709e30c4cd8b27ef2093b30061ab43cc08bec40fcb50ed472c4e4f69d6bbbd",
-    "maj": "2026-12-12T17:04:26Z"
+    "taille": 35520,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/ChromeDino.nwa",
+    "sha256": "9c812ee9df7ed4cbaec7608f1026c587f3624bdb33dfa071946be2d457cb7c40",
+    "maj": "2026-12-13T00:27:13Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/dinorun",
    "fr": {
@@ -1174,10 +1174,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "DonkeyKong.nwa",
-    "taille": 94932,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/DonkeyKong.nwa",
-    "sha256": "2f7001755836dbd55c83b59e0baee18569a721bf53dabaa8fa8ca68004914a04",
-    "maj": "2026-12-12T17:04:20Z"
+    "taille": 99600,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/DonkeyKong.nwa",
+    "sha256": "c0f33072f22ee49d60a607c997483a793f9736e33b97570683c002796b2d33a7",
+    "maj": "2026-12-13T00:27:07Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/donkeykong",
    "fr": {
@@ -1206,10 +1206,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "CoreBall.nwa",
-    "taille": 29624,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/CoreBall.nwa",
-    "sha256": "22e089f61290deb64a0a56fc9597bb200113977c8d1344ecbc83a82d2e106f86",
-    "maj": "2026-12-12T17:04:27Z"
+    "taille": 32556,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/CoreBall.nwa",
+    "sha256": "f5ad626b16d38daa5592f825658cb15c7db27239e630f3c457f81906a15d4574",
+    "maj": "2026-12-13T00:27:14Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/coreball",
    "fr": {
@@ -1248,10 +1248,10 @@
    ],
    "fichier": {
     "nom": "NumPowder.nwa",
-    "taille": 660844,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/NumPowder.nwa",
-    "sha256": "0d6f7903cc44dfab0cc4e172a2e808aba038710ed5597f8167f3bd741a70067a",
-    "maj": "2026-12-12T17:04:19Z"
+    "taille": 669212,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/NumPowder.nwa",
+    "sha256": "07eea5053be9151ff1275e30336aedc65c89c6665da9b25c3cc1b000b1b29456",
+    "maj": "2026-12-13T00:27:05Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/numpowder",
    "fr": {
@@ -1280,10 +1280,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "Snake.nwa",
-    "taille": 33136,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/Snake.nwa",
-    "sha256": "8a19718e8114ad12dda20179584360ef6a7a9fe8ea7aefd7ee0e8f43793b8cc2",
-    "maj": "2026-12-12T17:04:27Z"
+    "taille": 36088,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/Snake.nwa",
+    "sha256": "ec4510e644c124373ef390239b069568f99e85730a47c309210ef12a9937a5ba",
+    "maj": "2026-12-13T00:27:14Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/snake",
    "fr": {
@@ -1313,10 +1313,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "SonicTheHedgehog.nwa",
-    "taille": 1049084,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/SonicTheHedgehog.nwa",
-    "sha256": "6ab698a9d2a674b40dbb12e0ce6b2d58342d074bfa858de4715608f4c735f0fe",
-    "maj": "2026-12-12T17:04:20Z"
+    "taille": 1053764,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/SonicTheHedgehog.nwa",
+    "sha256": "ddb61b0ffa9296f0b74164e9fb00fdb239988e862b26b2a59b16351f3dad6138",
+    "maj": "2026-12-13T00:27:06Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/sonic",
    "fr": {
@@ -1345,10 +1345,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "TowerBlocks.nwa",
-    "taille": 31752,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/TowerBlocks.nwa",
-    "sha256": "e32f85ff2da9ab55bc0b63562435f0abff74b07f9f6df2afffba6a61469dec67",
-    "maj": "2026-12-12T17:04:27Z"
+    "taille": 34704,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/TowerBlocks.nwa",
+    "sha256": "8db34425621f3d585dd8ea34ca0a90f2a85a32037cd97cfb82ec79bd24c1bba4",
+    "maj": "2026-12-13T00:27:13Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/towerblock",
    "fr": {
@@ -1379,10 +1379,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "BindingOfIsaac.nwa",
-    "taille": 1281792,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/BindingOfIsaac.nwa",
-    "sha256": "5070cd105e95e7d2e8928eb1baebb5738227f166b75ce064cfd46c5d6a92ef76",
-    "maj": "2026-12-12T17:04:19Z"
+    "taille": 1286092,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/BindingOfIsaac.nwa",
+    "sha256": "c199a3fbc041d88a2b912574bac1d17603f881223afc0191dbb9143db3b31581",
+    "maj": "2026-12-13T00:27:06Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/isaac",
    "fr": {
@@ -1411,10 +1411,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "SpaceInvaders.nwa",
-    "taille": 21028,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/SpaceInvaders.nwa",
-    "sha256": "e9351f5f15459b045a0fe7796f0b93ee1b23039c1fc0286b8bec0c7637c13661",
-    "maj": "2026-12-12T17:04:28Z"
+    "taille": 24076,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/SpaceInvaders.nwa",
+    "sha256": "9c6fdf5dd500edf9393dec3ca3227c8f404946a7e39a09eefa3840de533dbc8a",
+    "maj": "2026-12-13T00:27:15Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/invaders",
    "fr": {
@@ -1444,10 +1444,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "HillClimbRacing.nwa",
-    "taille": 1489300,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/HillClimbRacing.nwa",
-    "sha256": "370d0c8bab58c94b585966b7ffaecd0ee5358bb51a3d505ac47b45878545bf35",
-    "maj": "2026-12-12T17:04:18Z"
+    "taille": 1494528,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/HillClimbRacing.nwa",
+    "sha256": "d93aca1494fe8fadc8e16e87df84c0cb5b1bde4a7fab74b14fde018f8b9998e6",
+    "maj": "2026-12-13T00:27:05Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/hillclimb",
    "fr": {
@@ -1476,10 +1476,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "BlockBreaker.nwa",
-    "taille": 26848,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/BlockBreaker.nwa",
-    "sha256": "ba7dab9f6b7a895d5c8ddd9a3a963886c457a2917ca8c1f473bd8438ea7bbf6e",
-    "maj": "2026-12-12T17:04:28Z"
+    "taille": 29804,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/BlockBreaker.nwa",
+    "sha256": "a08accff1a948b81d37c1c42c0bfbaa525e01f96da180d366da714e08a9c7039",
+    "maj": "2026-12-13T00:27:14Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/breakout",
    "fr": {
@@ -1508,10 +1508,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "2048.nwa",
-    "taille": 25592,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/2048.nwa",
-    "sha256": "1d9730119b04ef6ab8e21da06af7026eef79f7ccbbbd0113d0c4dc3c2a0dc3e7",
-    "maj": "2026-12-12T17:04:28Z"
+    "taille": 28464,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/2048.nwa",
+    "sha256": "7345bfc2c695a1f593b16ba8d94d1a7c630f26ac5660102c809e2ede6f7ef2cd",
+    "maj": "2026-12-13T00:27:14Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/g2048",
    "fr": {
@@ -1542,10 +1542,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "PolyTrack.nwa",
-    "taille": 1353892,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/PolyTrack.nwa",
-    "sha256": "61bc55c51e76d2a8eef70f65d51613a53d7b736154dc930f22d78443e81fb930",
-    "maj": "2026-12-12T17:04:21Z"
+    "taille": 1359628,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/PolyTrack.nwa",
+    "sha256": "37046b85e28c22aba38490985e7d00dc0f13018d02c1fd680093c672a811d9f6",
+    "maj": "2026-12-13T00:27:08Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/polytrack",
    "fr": {
@@ -1574,10 +1574,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "ConnectFour.nwa",
-    "taille": 29728,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/ConnectFour.nwa",
-    "sha256": "0d048faa1b2552cb8e2a76dd0f7413306e1b1f0e32096613e5c04c1fbbb15bf8",
-    "maj": "2026-12-12T17:04:27Z"
+    "taille": 32736,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/ConnectFour.nwa",
+    "sha256": "f8a502cf133c540617aaa6e4e5541efb495442d5082d7e887e779e8d313d6ea1",
+    "maj": "2026-12-13T00:27:14Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/connectfour",
    "fr": {
@@ -1607,10 +1607,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "ChampionIsland.nwa",
-    "taille": 2288256,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/ChampionIsland.nwa",
-    "sha256": "54058b0216bf9be0533891c7c11f00c065ad73052682c984483b69fac3d7af98",
-    "maj": "2026-12-12T17:04:18Z"
+    "taille": 2294488,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/ChampionIsland.nwa",
+    "sha256": "886c940d9fd51246f53755a162c43fd2a06db015076a97053995ee09159af700",
+    "maj": "2026-12-13T00:27:05Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/championisland",
    "fr": {
@@ -1639,10 +1639,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "UltimateTicTacToe.nwa",
-    "taille": 36596,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/UltimateTicTacToe.nwa",
-    "sha256": "3c764052bf492e052b14b63783929eaee05564f52b2fa62c6bf6da48b839c442",
-    "maj": "2026-12-12T17:04:28Z"
+    "taille": 39420,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/UltimateTicTacToe.nwa",
+    "sha256": "a961f8f8e8acdfe8e576e6f6116fa131e5777c180f9765083fa58d8cb06424de",
+    "maj": "2026-12-13T00:27:15Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/uttt",
    "fr": {
@@ -1673,10 +1673,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "FinalEarth2.nwa",
-    "taille": 1424296,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/FinalEarth2.nwa",
-    "sha256": "83a68e8b0b030b25e87f23673f8845fe9c1e5c3c4d64eeda90a85f3798ec2ecf",
-    "maj": "2026-12-12T17:04:19Z"
+    "taille": 1432064,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/FinalEarth2.nwa",
+    "sha256": "7a3de545961ba162be7b8cf46b61471b560c637d21f9992228870e75dc3f72e5",
+    "maj": "2026-12-13T00:27:05Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/finalearth2",
    "fr": {
@@ -1705,10 +1705,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "Sokoban.nwa",
-    "taille": 37064,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/Sokoban.nwa",
-    "sha256": "6a9f0eb39b63aca0b363c0b96fda960247f1b492c0495a9fe5161f44bcfec3f6",
-    "maj": "2026-12-12T17:04:28Z"
+    "taille": 39964,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/Sokoban.nwa",
+    "sha256": "38c1d23866bbdad57d69925ba66ba83e2680b58ccb53d8bb6e9980e68d6e21c1",
+    "maj": "2026-12-13T00:27:15Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/sokoban",
    "fr": {
@@ -1738,10 +1738,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "LevelDevil.nwa",
-    "taille": 84512,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/LevelDevil.nwa",
-    "sha256": "8a817fad0b2d0771db71c83964eb516450ab29e63b9b3c3ed6bf9f262192763e",
-    "maj": "2026-12-12T17:04:19Z"
+    "taille": 87800,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/LevelDevil.nwa",
+    "sha256": "9b81d7f30b9bf2dcb66d1c2b6a1fd570983334162cec5a81f8709851435482ea",
+    "maj": "2026-12-13T00:27:05Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/leveldevil",
    "fr": {
@@ -1770,10 +1770,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "Sudoku.nwa",
-    "taille": 32944,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/Sudoku.nwa",
-    "sha256": "62df994cdfa1aaae56f598ff4eb5a02f6f12e203cb1fd4e2c7e8a1f4fd94d14d",
-    "maj": "2026-12-12T17:04:28Z"
+    "taille": 35736,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/Sudoku.nwa",
+    "sha256": "800d40ab5a89716e8e123298391c967d01a182c1528d9986b87529f5dbf1be45",
+    "maj": "2026-12-13T00:27:15Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/sudoku",
    "fr": {
@@ -1803,10 +1803,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "CookieClicker.nwa",
-    "taille": 1345500,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/CookieClicker.nwa",
-    "sha256": "192ecd93915afb56a325584cb068dcd5d63e53f0cf848467189736a89f197a4f",
-    "maj": "2026-12-12T17:04:20Z"
+    "taille": 1351928,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/CookieClicker.nwa",
+    "sha256": "aeb31e0887b9786e19990fa20b25e77ba123a74273a325c63f5edb70cacb9015",
+    "maj": "2026-12-13T00:27:06Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/cookieclicker",
    "fr": {
@@ -1835,10 +1835,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "Minesweeper.nwa",
-    "taille": 30484,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/Minesweeper.nwa",
-    "sha256": "7e618aaa348ffbf9f3fd67dbadd7e57241f2c31af343cd4db2190799e07b783d",
-    "maj": "2026-12-12T17:04:28Z"
+    "taille": 33236,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/Minesweeper.nwa",
+    "sha256": "162beedc682d3374180e78771f153439f51ca9568aa2038fc766d38d907cdc4e",
+    "maj": "2026-12-13T00:27:14Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/minesweeper",
    "fr": {
@@ -1894,10 +1894,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "UniversalPaperclips.nwa",
-    "taille": 204116,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/UniversalPaperclips.nwa",
-    "sha256": "930c6314711d901c9c5d43a9759caf2f0549adccf2bbdb853b8f8b52a7c14514",
-    "maj": "2026-12-12T17:04:21Z"
+    "taille": 209960,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/UniversalPaperclips.nwa",
+    "sha256": "a38646ce0c010151a5ecda5c01fcd7b36954bce0ea5d30c3d1e09772f5176eb2",
+    "maj": "2026-12-13T00:27:08Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/paperclips",
    "fr": {
@@ -1926,10 +1926,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "Solitaire.nwa",
-    "taille": 32624,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/Solitaire.nwa",
-    "sha256": "f432e5d1daeb3134f688d04c6482a721c9068ea1496545e1f56c1b752fb7d9e0",
-    "maj": "2026-12-12T17:04:27Z"
+    "taille": 35596,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/Solitaire.nwa",
+    "sha256": "7230d3936de3b3312768ae2ffdc1b7941a6c14fb3b5c2ccdca1d7585d48fbb94",
+    "maj": "2026-12-13T00:27:14Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/solitaire",
    "fr": {
@@ -1959,10 +1959,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "BadTimeSimulator.nwa",
-    "taille": 192080,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/BadTimeSimulator.nwa",
-    "sha256": "c6dceac66a152edd428d8e527d56e8726fb8ffba58ce7c5fef0ae24dd8402e25",
-    "maj": "2026-12-12T17:04:21Z"
+    "taille": 197308,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/BadTimeSimulator.nwa",
+    "sha256": "63d11a462ee3b2d56cee1474ee45c4c0fccfba2189721094b774c10ff3793d4d",
+    "maj": "2026-12-13T00:27:08Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/badtime",
    "fr": {
@@ -2021,10 +2021,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "Rider.nwa",
-    "taille": 557512,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/Rider.nwa",
-    "sha256": "cadc66496bad6bfb3d01d4e744c2b86b0a693f38a71e5c519d088ebb12ab0391",
-    "maj": "2026-12-12T17:04:22Z"
+    "taille": 561332,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/Rider.nwa",
+    "sha256": "c9769271d6bc135b4332493422910afb3ae54a087d6cff0d7c3405aa0e4a08b4",
+    "maj": "2026-12-13T00:27:08Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/rider",
    "fr": {
@@ -2053,10 +2053,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "NumVisuals.nwa",
-    "taille": 101756,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/NumVisuals.nwa",
-    "sha256": "d86db05f45d653f27f66280aac770bf93fcf57b0f3102bb37f6687be829af1a9",
-    "maj": "2026-12-12T17:04:19Z"
+    "taille": 104660,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/NumVisuals.nwa",
+    "sha256": "81abf0b4857cdb961df875e6005fe41bd30fc371c596fe975a8434f1d558e48c",
+    "maj": "2026-12-13T00:27:06Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/numvisuals",
    "fr": {
@@ -2086,10 +2086,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "SnowRider3D.nwa",
-    "taille": 627900,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/SnowRider3D.nwa",
-    "sha256": "2eff94a46d7fe23b7c71e88a16841696577435e95962aead3e7f81dc9b416389",
-    "maj": "2026-12-12T17:04:22Z"
+    "taille": 633320,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/SnowRider3D.nwa",
+    "sha256": "daad5e393254d14e7ff219a4ca1f53348400847951f9fc52b123196d605a37c0",
+    "maj": "2026-12-13T00:27:08Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/snowrider",
    "fr": {
@@ -2119,10 +2119,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "TempleRun.nwa",
-    "taille": 1995600,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/TempleRun.nwa",
-    "sha256": "c80d29a60a7fd03da397a8413a90c71cf930675b77382e79e2c9f15ae8f467dc",
-    "maj": "2026-12-12T17:04:22Z"
+    "taille": 2000944,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/TempleRun.nwa",
+    "sha256": "0455c1125c8fb477a68d814389aa613754fd09981ab3d60ebee6993228bf6f38",
+    "maj": "2026-12-13T00:27:09Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/templerun",
    "fr": {
@@ -2153,10 +2153,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "FiveNightsAtFreddys2.nwa",
-    "taille": 1824160,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/FiveNightsAtFreddys2.nwa",
-    "sha256": "6000c8e6b19e04e9f7f7b2252538443cfee8a51836898b93ba3a161a942ed9eb",
-    "maj": "2026-12-12T17:04:22Z"
+    "taille": 1829296,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/FiveNightsAtFreddys2.nwa",
+    "sha256": "6df716983b51d934ee8d10aa014de4cf2351fca1e2cdb0b9039447b456b2966d",
+    "maj": "2026-12-13T00:27:09Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/fnaf2",
    "fr": {
@@ -2186,10 +2186,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "Famidash.nwa",
-    "taille": 1908108,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/Famidash.nwa",
-    "sha256": "d44da60a1a90d5bfbedcd4c8995a87f84e2f978cee4cf2d04ef03e2bf6b9942f",
-    "maj": "2026-12-12T17:04:23Z"
+    "taille": 1913832,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/Famidash.nwa",
+    "sha256": "b1a621a23167fa005bb3880f9e6c2a1ca594d62e8c3c36ed19bd9dce4221b570",
+    "maj": "2026-12-13T00:27:09Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/famidash",
    "fr": {
@@ -2220,10 +2220,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "FiveNightsAtFreddys3.nwa",
-    "taille": 1391092,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/FiveNightsAtFreddys3.nwa",
-    "sha256": "9f7651a4cb9010d1119f74e90da5eb1797d6b04ef3ed5aca89d1aa6a8b18d01e",
-    "maj": "2026-12-12T17:04:22Z"
+    "taille": 1395556,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/FiveNightsAtFreddys3.nwa",
+    "sha256": "8d229c99b9eeaa34f0710516def3beca15e9293943f210e3282d17cc6a3b14ca",
+    "maj": "2026-12-13T00:27:09Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/fnaf3",
    "fr": {
@@ -2254,10 +2254,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "FiveNightsAtFreddys4.nwa",
-    "taille": 1305688,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/FiveNightsAtFreddys4.nwa",
-    "sha256": "5af38e6c36319995abbffa923efa453b8c7549277779cd76bc85ea335e789fa9",
-    "maj": "2026-12-12T17:04:22Z"
+    "taille": 1310348,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/FiveNightsAtFreddys4.nwa",
+    "sha256": "7a2e8fac0fa6b7e92dcff89134ec8499bc96b68d0da974382b2a657528e9f864",
+    "maj": "2026-12-13T00:27:09Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/fnaf4",
    "fr": {
@@ -2288,10 +2288,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "ClashRoyale.nwa",
-    "taille": 1362784,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/ClashRoyale.nwa",
-    "sha256": "f2c80f04e4733ce54cb6530186611aa79d5d78c1dbaa4f4ef4958ff3c4140e1f",
-    "maj": "2026-12-12T17:04:23Z"
+    "taille": 1368300,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/ClashRoyale.nwa",
+    "sha256": "5348adf26c66830f2c8442d30fb04a9dda6a3e59584e6241ca6586a137db4b42",
+    "maj": "2026-12-13T00:27:10Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/clashroyale",
    "fr": {
@@ -2321,10 +2321,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "CatNinja.nwa",
-    "taille": 267316,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/CatNinja.nwa",
-    "sha256": "6c2b995c0b3ca41ccb672fc92f5eef1cbede0c3caa6e4e6d1876154e8578bc40",
-    "maj": "2026-12-12T17:04:23Z"
+    "taille": 272804,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/CatNinja.nwa",
+    "sha256": "cb176c64dabb3531290080807ecca64adb3d487e71d233bdd473bb7607009fb6",
+    "maj": "2026-12-13T00:27:10Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/catninja",
    "fr": {
@@ -2354,10 +2354,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "KingdomRush.nwa",
-    "taille": 1803744,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/KingdomRush.nwa",
-    "sha256": "f973dd0a09aacd6df81655b00b7771f5a71361eabfb5c716be4953ee1f30fd9f",
-    "maj": "2026-12-12T17:04:23Z"
+    "taille": 1809556,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/KingdomRush.nwa",
+    "sha256": "17a0d6e60040b89eb661facb13588d1d4f521780e6b2f3b05d405e058e147b82",
+    "maj": "2026-12-13T00:27:10Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/kingdomrush",
    "fr": {
@@ -2393,10 +2393,10 @@
    ],
    "fichier": {
     "nom": "Deltarune.nwa",
-    "taille": 1378644,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/Deltarune.nwa",
-    "sha256": "e64b64e3740a30e072c320690c6f11e6b781ae461096d5c5ea45b8fb877c1d91",
-    "maj": "2026-12-12T17:04:18Z"
+    "taille": 1382804,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/Deltarune.nwa",
+    "sha256": "e61de276cbc2979d3206cec2c356dfff4daf21b505d6a8356cd57533b9ac0130",
+    "maj": "2026-12-13T00:27:04Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/deltarune",
    "fr": {
@@ -2428,10 +2428,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "FiveNightsAtFreddysWorld.nwa",
-    "taille": 4891544,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/FiveNightsAtFreddysWorld.nwa",
-    "sha256": "df615e1f3d8d62752679165e595d222bd8bd65fc30d23c2c2e53998ae99f41df",
-    "maj": "2026-12-12T17:04:23Z"
+    "taille": 4895660,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/FiveNightsAtFreddysWorld.nwa",
+    "sha256": "26739ea0dcd77247ab5ed125554b02ad236f50f214e9899f085a01724ea91891",
+    "maj": "2026-12-13T00:27:09Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/fnafworld",
    "fr": {
@@ -2461,10 +2461,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "MrBullet.nwa",
-    "taille": 555456,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/MrBullet.nwa",
-    "sha256": "33b73c25d73529537444a9da2915f17dda71960d10012a689b8e8e8127cde34d",
-    "maj": "2026-12-12T17:04:23Z"
+    "taille": 561200,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/MrBullet.nwa",
+    "sha256": "be37253f677e06fd1f1e0c3bf7fe3a9169bace073482943f6bad30a73ad46505",
+    "maj": "2026-12-13T00:27:10Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/mrbullet",
    "fr": {
@@ -2497,9 +2497,9 @@
    "fichier": {
     "nom": "NumPico.nwa",
     "taille": 371728,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/NumPico.nwa",
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/NumPico.nwa",
     "sha256": "661103f81b87e20befcc7489dc263029aa469e493873fe17c442d4668e7e3cae",
-    "maj": "2026-12-12T17:04:25Z"
+    "maj": "2026-12-13T00:27:12Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/numpico",
    "fr": {
@@ -2529,10 +2529,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "MotoX3M.nwa",
-    "taille": 1943120,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/MotoX3M.nwa",
-    "sha256": "e620669d59873e130d3f10eb3f9be50a3d25a695b96fa7f13ce55638e9094a34",
-    "maj": "2026-12-12T17:04:24Z"
+    "taille": 1948804,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/MotoX3M.nwa",
+    "sha256": "e6ceeab9b688f95d8cb398794d940050f875c05c5276a16e2fb1057ef0eb80a4",
+    "maj": "2026-12-13T00:27:10Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/motox3m",
    "fr": {
@@ -2563,10 +2563,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "AmongUs.nwa",
-    "taille": 1703452,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/AmongUs.nwa",
-    "sha256": "8ae4453dc492f29ac523fa391519cfe18a07825aeec536ed8b4174d45fb0e3cd",
-    "maj": "2026-12-12T17:04:24Z"
+    "taille": 1708632,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/AmongUs.nwa",
+    "sha256": "f55fe1c2699329ab8641d44d29e4ad27cb55904ac31d66e25838e7ab2b2b7c52",
+    "maj": "2026-12-13T00:27:10Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/amongus",
    "fr": {
@@ -2596,10 +2596,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "Imposter.nwa",
-    "taille": 88152,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/Imposter.nwa",
-    "sha256": "21cc37449753a0a85abb226b7352e0df036e3bb39d578f9387d3e97516dfdb37",
-    "maj": "2026-12-12T17:04:23Z"
+    "taille": 93820,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/Imposter.nwa",
+    "sha256": "26baf8ec3ee1fc852bf34fce1c91b9cdc932ce563bb92ee62cf27ef2c8c135f5",
+    "maj": "2026-12-13T00:27:10Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/imposter",
    "fr": {
@@ -2629,10 +2629,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "FourPlayers.nwa",
-    "taille": 172312,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/FourPlayers.nwa",
-    "sha256": "1c8cb10b99d16bcaf8430aa0559fab8b994d051a541f7cd8191a3cc4d4875ed5",
-    "maj": "2026-12-12T17:04:24Z"
+    "taille": 178148,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/FourPlayers.nwa",
+    "sha256": "676a5fde0d213882ed0377aed9678e0f3ee669736fc4d6a79f0f9951da253968",
+    "maj": "2026-12-13T00:27:10Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/fourplayer",
    "fr": {
@@ -2665,10 +2665,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "HollowKnightFungalWastes.nwa",
-    "taille": 1788620,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/HollowKnightFungalWastes.nwa",
-    "sha256": "e262722223661012b2db3861b7e317cc1c3b2a8a63e689ef52a6acc1c175524d",
-    "maj": "2026-12-12T17:04:17Z"
+    "taille": 1793556,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/HollowKnightFungalWastes.nwa",
+    "sha256": "dff6a7038c786b3ad0f9693a080c490e41ded622545644fbea863866058ca9f4",
+    "maj": "2026-12-13T00:27:04Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/hkfungal",
    "fr": {
@@ -2698,10 +2698,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "CircloO.nwa",
-    "taille": 144472,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/CircloO.nwa",
-    "sha256": "5121ca2657167a57e48fab85b245f173da04c0b6b823d1badbc6a192b75e4890",
-    "maj": "2026-12-12T17:04:24Z"
+    "taille": 150168,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/CircloO.nwa",
+    "sha256": "c874f86500995524833a8f25768668bfc6cbcf650581b8215f25fa2fc15f3618",
+    "maj": "2026-12-13T00:27:11Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/circloo",
    "fr": {
@@ -2731,10 +2731,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "GSwitch2.nwa",
-    "taille": 591368,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/GSwitch2.nwa",
-    "sha256": "9107e7f0097abaf7350ae164568e35db79cef5ea2a101fad13bc72e23af186d5",
-    "maj": "2026-12-12T17:04:25Z"
+    "taille": 597812,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/GSwitch2.nwa",
+    "sha256": "ead6c67df3cf9ff691618e98a09dedb4435a7bc88ce79d9ca884118be00f90d3",
+    "maj": "2026-12-13T00:27:11Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/gswitch2",
    "fr": {
@@ -2764,10 +2764,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "WorldsHardestGame.nwa",
-    "taille": 277008,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/WorldsHardestGame.nwa",
-    "sha256": "aefc7bcd7d34a3f423c583c8c29714bf99b1f5245bba8a4b93f14a2e2c176500",
-    "maj": "2026-12-12T17:04:24Z"
+    "taille": 282128,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/WorldsHardestGame.nwa",
+    "sha256": "479092e258a5b776d2a7f1dc93d943f7c96793907eaec45f4076dfa629c11ceb",
+    "maj": "2026-12-13T00:27:11Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/worldshardestgame",
    "fr": {
@@ -2797,10 +2797,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "RagdollArchers.nwa",
-    "taille": 301400,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/RagdollArchers.nwa",
-    "sha256": "688ca34c973c26e2b7ae6199eecd117abbfac9334e7fdfc1dd0cc98cd6b7e931",
-    "maj": "2026-12-12T17:04:24Z"
+    "taille": 307872,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/RagdollArchers.nwa",
+    "sha256": "6644e0f86548bd5506b82242bd4a33c2d67e4bfc937a09ebd3b57947a428c61d",
+    "maj": "2026-12-13T00:27:11Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/ragdollarchers",
    "fr": {
@@ -2830,10 +2830,10 @@
    "reinitialiser": [],
    "fichier": {
     "nom": "BrawlStars.nwa",
-    "taille": 207388,
-    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.45/BrawlStars.nwa",
-    "sha256": "b5253b7ed75ce67df7ee417428bae16990078ba11b2e3ec43f4850970de8f2bc",
-    "maj": "2026-12-12T17:04:25Z"
+    "taille": 213232,
+    "url": "https://github.com/Mason363/NumPlay/releases/download/v1.24.46/BrawlStars.nwa",
+    "sha256": "51aeb6753bd93317102814c882be6ac66f27e33dc08c4fe0b151f8fa42b9e6e4",
+    "maj": "2026-12-13T00:27:11Z"
    },
    "depot": "https://github.com/Mason363/NumPlay/tree/main/games/brawlstars",
    "fr": {
@@ -2906,6 +2906,23 @@
   }
  ],
  "versions": [
+  {
+   "num": "1.24.46",
+   "titre": "One save file a game, and more games in French and Chinese",
+   "titre_fr": "Un fichier de sauvegarde par jeu, et plus de jeux en français et en chinois",
+   "notes": [
+    {
+     "jeu": "Saves",
+     "texte": "NumPlay's games keep their saves in numplay_saves.py, each big game in its own script. Old save files move there the first time you play.",
+     "texte_fr": "Les jeux de NumPlay enregistrent leurs sauvegardes dans numplay_saves.py, chaque gros jeu ayant son propre script. Les anciens fichiers de sauvegarde y sont déplacés la première fois que tu joues."
+    },
+    {
+     "jeu": "Languages",
+     "texte": "33 more games in French and Chinese, and Celeste in French.",
+     "texte_fr": "33 jeux supplémentaires en français et en chinois, et « Celeste » en français."
+    }
+   ]
+  },
   {
    "num": "1.24.45",
    "titre": "Studio installs on your calculator",
