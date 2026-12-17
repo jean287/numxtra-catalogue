@@ -1,0 +1,9 @@
+{
+  "version": "2.0",
+  "code": 3,
+  "apk": "https://github.com/jean287/numxtra-catalogue/releases/download/accueil-2.0/Accueil.apk",
+  "sha256": "6de7d5f035f51aa0b912b149bde88590550c6db79082e48273e7ffbd6fa3ba2d",
+  "notes": [
+    "Onglets Messages, Ventes et Ads"
+  ]
+}
